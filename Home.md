@@ -3,6 +3,7 @@
 ## Introduction to web3 and dapps
 
 * [CS251 lecture 1](https://cs251.stanford.edu/lectures/lecture1.pdf)
+* [Solana 101](https://github.com/Solana-Workshops/solana-101#solana-101)
 
 ## GeekcampSG 2023
 
