@@ -4,6 +4,8 @@
 
 * [CS251 lecture 1](https://cs251.stanford.edu/lectures/lecture1.pdf)
 * [Solana 101](https://github.com/Solana-Workshops/solana-101#solana-101)
+* [Metis @ Breakpoint 2023](https://github.com/melvinzhang/garden/files/13335456/Metis.slides.for.Breakpoint.2023.pdf)
+
 
 ## GeekcampSG 2023
 
