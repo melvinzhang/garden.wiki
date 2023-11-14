@@ -1,4 +1,4 @@
-# Resources
+
 
 ## Introduction to web3 and dapps
 
